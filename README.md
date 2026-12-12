@@ -2,7 +2,7 @@
 
 # Zhenshuo Zhang
 
-<img src="assets/study-companion.gif" width="300" alt="An animated study companion reading by a sunlit window" />
+<img src="assets/study-companion.gif" width="1080" alt="A study companion gently blinks in a sunlit reading room" />
 
 [Email](mailto:zz7y24@gmail.com)
 
