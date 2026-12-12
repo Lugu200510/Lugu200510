@@ -2,9 +2,7 @@
 
 # Zhenshuo Zhang
 
-<img src="assets/blue-character.png" width="142" alt="A small blue cartoon character" />
-
-**BEng (Hons) Electronic Engineering · University of Southampton · 2027**
+<img src="assets/blue-character-idle.gif" width="152" alt="A hand-drawn character in a blue hoodie blinks and sways gently" />
 
 [Email](mailto:zz7y24@gmail.com)
 
@@ -14,7 +12,7 @@
 
 ## About me
 
-I’m interested in RTL design, FPGA development and digital verification. I work with SystemVerilog and C, from simulation through testing on hardware.
+I’m a final-year Electronic Engineering student at the University of Southampton. I mainly use SystemVerilog to design and verify RTL, and C for embedded work. I’m especially interested in FPGA development and digital IC verification.
 
 ## Tools
 
