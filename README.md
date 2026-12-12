@@ -1,29 +1,30 @@
-<!-- GitHub Profile: https://github.com/Lugu200510 -->
-
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:115E75,100:0D9488&height=175&section=header&text=Zhenshuo%20Zhang&fontSize=48&fontAlignY=38&desc=Digital%20Hardware%20%7C%20IC%20Design%20%7C%20FPGA&descAlignY=62&descSize=18&fontColor=FFFFFF)
+# Zhenshuo Zhang
 
-**BEng (Hons) Electronic Engineering · University of Southampton · Class of 2027**
+**RTL Design · FPGA Development · Digital Verification**
 
-[![Email](https://img.shields.io/badge/Email-zz7y24%40gmail.com-0E7490?style=flat-square&logo=gmail&logoColor=white)](mailto:zz7y24@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Lugu200510-111827?style=flat-square&logo=github&logoColor=white)](https://github.com/Lugu200510)
+![An animated blue engineer at a hardware test bench](assets/blue-engineer.gif)
+
+**BEng (Hons) Electronic Engineering · University of Southampton · 2027**
+
+[Email](mailto:zz7y24@gmail.com) · [GitHub projects](https://github.com/Lugu200510?tab=repositories)
 
 </div>
 
-## 👋 About Me
+## About me
 
-Electronic Engineering undergraduate focused on **digital hardware, semiconductor design, and embedded systems**, with hands-on experience in **IC design & verification, FPGA development, and robotics testing**.
+I’m an Electronic Engineering student interested in building and verifying digital hardware. I work with SystemVerilog and C, and I enjoy following a design from simulation to an FPGA or embedded board. My recent work covers FPGA signal processing, FIFO verification and wireless networking on microcontrollers.
 
-## 💻 Skills & Tools
+## Selected projects
 
-<div align="center">
+| Project | What I built and verified |
+| --- | --- |
+| [16-tap FIR audio filter on DE1-SoC](https://github.com/Lugu200510/de1-soc-16tap-fir-audio-filter) | A stereo SystemVerilog filter with a sequential MAC datapath. Four RTL configurations passed model-based Verilator checks. |
+| [SystemVerilog FIFO design and verification](https://github.com/Lugu200510/systemverilog-fifo-verification) | A parameterised synchronous FIFO with a self-checking testbench, SVA and functional coverage. I checked multiple depths, including non-powers of two. |
 
-![Verilog](https://img.shields.io/badge/Verilog%20%2F%20SystemVerilog-RTL-0891B2?style=flat-square)
-![FPGA](https://img.shields.io/badge/FPGA-Quartus%20%7C%20Vivado%20%7C%20ModelSim-0F766E?style=flat-square)
-![EDA](https://img.shields.io/badge/EDA-VCS%20%7C%20Verdi%20%7C%20S--Edit%20%7C%20L--Edit-334155?style=flat-square)
+## Tools
 
-<img src="https://skillicons.dev/icons?i=python,c,cpp,linux,git,vscode" alt="Python, C, C++, Linux, Git, VS Code" />
-
-</div>
-
+- **RTL and verification** · Verilog, SystemVerilog, SVA, ModelSim, VCS, Verdi
+- **FPGA and embedded** · Quartus, Vivado, C, C++
+- **Development** · Python, Linux, Git
