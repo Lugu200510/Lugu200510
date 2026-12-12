@@ -2,29 +2,27 @@
 
 # Zhenshuo Zhang
 
-**RTL Design · FPGA Development · Digital Verification**
-
-![An animated blue engineer at a hardware test bench](assets/blue-engineer.gif)
+<img src="assets/blue-character.png" width="142" alt="A small blue cartoon character" />
 
 **BEng (Hons) Electronic Engineering · University of Southampton · 2027**
 
-[Email](mailto:zz7y24@gmail.com) · [GitHub projects](https://github.com/Lugu200510?tab=repositories)
+[Email](mailto:zz7y24@gmail.com)
+
+<img src="assets/logic-trace.gif" width="410" alt="A moving highlight across a digital logic trace" />
 
 </div>
 
 ## About me
 
-I’m an Electronic Engineering student interested in building and verifying digital hardware. I work with SystemVerilog and C, and I enjoy following a design from simulation to an FPGA or embedded board. My recent work covers FPGA signal processing, FIFO verification and wireless networking on microcontrollers.
-
-## Selected projects
-
-| Project | What I built and verified |
-| --- | --- |
-| [16-tap FIR audio filter on DE1-SoC](https://github.com/Lugu200510/de1-soc-16tap-fir-audio-filter) | A stereo SystemVerilog filter with a sequential MAC datapath. Four RTL configurations passed model-based Verilator checks. |
-| [SystemVerilog FIFO design and verification](https://github.com/Lugu200510/systemverilog-fifo-verification) | A parameterised synchronous FIFO with a self-checking testbench, SVA and functional coverage. I checked multiple depths, including non-powers of two. |
+I’m interested in RTL design, FPGA development and digital verification. I work with SystemVerilog and C, from simulation through testing on hardware.
 
 ## Tools
 
-- **RTL and verification** · Verilog, SystemVerilog, SVA, ModelSim, VCS, Verdi
-- **FPGA and embedded** · Quartus, Vivado, C, C++
-- **Development** · Python, Linux, Git
+| Area | Languages and tools |
+| --- | --- |
+| **RTL and verification** | Verilog, SystemVerilog, SystemVerilog Assertions (SVA) |
+| **Simulation and debug** | VCS, Verdi, ModelSim, Verilator, Icarus Verilog |
+| **FPGA implementation** | Vivado, Quartus Prime |
+| **IC schematic and layout** | Tanner S-Edit, L-Edit |
+| **Embedded development** | C, C++, AVR-GCC, AVRDUDE, USBasp, PuTTY |
+| **Scripting and workflow** | Python, GNU Make, Git, Linux/WSL, VS Code |
