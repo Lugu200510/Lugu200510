@@ -52,8 +52,6 @@ I’m an Electronic Engineering student at the University of Southampton. I writ
   <img src="assets/tools/cpp.png" height="24" alt="C++" />
   <img src="assets/tools/avr-gcc.png" height="24" alt="AVR-GCC" />
   <img src="assets/tools/avrdude.png" height="24" alt="AVRDUDE" />
-  <img src="assets/tools/usbasp.png" height="24" alt="USBasp" />
-  <img src="assets/tools/putty.png" height="24" alt="PuTTY" />
 </p>
 
 <p>
