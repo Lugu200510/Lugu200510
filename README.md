@@ -12,7 +12,7 @@
 
 ## About me
 
-I’m an Electronic Engineering student at the University of Southampton. I write RTL in Verilog and SystemVerilog and verify it with self-checking testbenches, assertions and functional coverage. I also write C for AVR microcontrollers and debug firmware on the board with serial logs. I’m especially interested in FPGA design and digital IC verification.
+I’m an Electronic Engineering student at the University of Southampton. I write RTL in Verilog and SystemVerilog and verify it with self-checking testbenches, assertions and functional coverage. I also write C for AVR microcontrollers and debug firmware on the board with serial logs. 
 
 > The simulator said PASS. The board asked me to check the clock again.
 
