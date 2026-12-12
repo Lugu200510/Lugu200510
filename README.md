@@ -12,15 +12,15 @@
 
 ## About me
 
-I’m a final-year Electronic Engineering student at the University of Southampton. I mainly use SystemVerilog to design and verify RTL, and C for embedded work. I’m especially interested in FPGA development and digital IC verification.
+I’m an Electronic Engineering student at the University of Southampton. I mainly use Verilog or SystemVerilog to design and verify RTL, and C for embedded work. I’m especially interested in FPGA development and digital IC design and verification.
 
 ## Tools
 
 | Area | Languages and tools |
 | --- | --- |
 | **RTL and verification** | Verilog, SystemVerilog, SystemVerilog Assertions (SVA) |
-| **Simulation and debug** | VCS, Verdi, ModelSim, Verilator, Icarus Verilog |
+| **Simulation and debug** | VCS, Verdi, ModelSim |
 | **FPGA implementation** | Vivado, Quartus Prime |
 | **IC schematic and layout** | Tanner S-Edit, L-Edit |
-| **Embedded development** | C, C++, AVR-GCC, AVRDUDE, USBasp, PuTTY |
+| **Embedded development** | C, C++, AVR-GCC |
 | **Scripting and workflow** | Python, GNU Make, Git, Linux/WSL, VS Code |
